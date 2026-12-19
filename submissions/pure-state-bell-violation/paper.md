@@ -4,7 +4,9 @@ We give a Lean proof of Gisin's theorem for arbitrary finite-dimensional biparti
 
 ## Scope
 
-This is a formalization of the pure-state theorem of Gisin, with an explicit higher-dimensional construction in the spirit of Gisin and Peres. It gives a partial answer to IIS-O-7231. That question allows two local filters applied before the settings are chosen, with positive joint success probability. For pure states both filters here are the identity. The Lean target for the general reduction uses ordinary measurements on tensor copies, with no preliminary filtering.
+**Partial result.** The proof applies to entangled pure states. Whether every mixed entangled state yields a Bell violation after filtering finitely many copies remains the open part of the question. This version clarifies the scope in the registry. The Lean project is unchanged.
+
+This is a formalization of the pure-state theorem of Gisin, with an explicit higher-dimensional construction in the spirit of Gisin and Peres. The finite-copy question IIS-O-7231 allows two local filters applied before the settings are chosen, with positive joint success probability. For pure states both filters here are the identity. The Lean target for the general reduction uses ordinary measurements on tensor copies, with no preliminary filtering.
 
 **Theorem 1 (one copy, `PureStateBell.gisin`).** Let $\psi$ be a vector on $\mathbb C^m\otimes\mathbb C^n$ such that $\rho=|\psi\rangle\langle\psi|$ has trace one and is entangled. Each party can choose between two binary projective measurements so that the resulting probability table is Bell nonlocal. One copy of $\rho$ suffices.
 
@@ -90,7 +92,6 @@ The Lean source `math/GisinTheorem.lean` contains the CHSH calculation and the t
 
 - [N. Gisin, Bell's inequality holds for all non-product states](https://doi.org/10.1016/0375-9601(91)90805-I)
 - [N. Gisin and A. Peres, Maximal violation of Bell's inequality for arbitrarily large spin](https://doi.org/10.1016/0375-9601(92)90949-M)
-- [IsItSolved, Bell nonlocality from finitely many copies of every entangled state](https://isitsolved.com/open/IIS-O-7231)
 - [TCS500, Bell nonlocality with pre-setting filters](https://vaclavrozhon.github.io/atlas/index.html#TCS-7308)
 - [Open Quantum Problems, many-copy Bell nonlocality](https://openquantumproblems.com/p/N12)
 - [Lean entry module](lean/PureStateBell.lean)
