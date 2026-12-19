@@ -6,14 +6,15 @@ Each note states the result, explains the argument and identifies the declaratio
 
 | Proof note | Lean project | Paper | Verification |
 |:--|:--|:--|:--|
-| [Rigidity, algebraicity and finiteness of complete mutually unbiased bases](submissions/complete-unbiased-bases/paper.md) | [Source](submissions/complete-unbiased-bases) | Preparing | — |
+| [One-bit simulation of qubit pairs from Schmidt weight 59/100](submissions/one-bit-simulation/paper.md) | [Source](submissions/one-bit-simulation) | Preparing | — |
+| [Rigidity, algebraicity and finiteness of complete mutually unbiased bases](submissions/complete-unbiased-bases/paper.md) | [Source](submissions/complete-unbiased-bases) | [iis:2612.01677](https://isitsolved.com/journal/217683fcb13f) | [Receipt](https://isitsolved.com/lean/receipts/0748e28343d4) |
 | [Stone’s theorem in both directions for strongly continuous unitary groups](submissions/unitary-groups/paper.md) | [Source](submissions/unitary-groups) | [iis:2612.01671](https://isitsolved.com/journal/421b754e752b) | [Receipt](https://isitsolved.com/lean/receipts/d4b08c280f20) |
 | [Equal reduced entropies and the deficit in the Araki–Lieb inequality](submissions/reduced-entropies/paper.md) | [Source](submissions/reduced-entropies) | [iis:2612.01672](https://isitsolved.com/journal/9e1e6366e479) | [Receipt](https://isitsolved.com/lean/receipts/fcae0eb08d90) |
 | [Canonical commutators on polynomial Fock space](submissions/polynomial-fock-space/paper.md) | [Source](submissions/polynomial-fock-space) | [iis:2612.01673](https://isitsolved.com/journal/977e1b7c99c3) | [Receipt](https://isitsolved.com/lean/receipts/a3e31fa5a4c3) |
 | [A variational proof of strong subadditivity for positive semidefinite matrices](submissions/strong-subadditivity/paper.md) | [Source](submissions/strong-subadditivity) | [iis:2612.01674](https://isitsolved.com/journal/87f463bac965) | [Receipt](https://isitsolved.com/lean/receipts/ad6f74698575) |
 | [The Coulomb potential as the Fourier transform of static exchange](submissions/coulomb-transform/paper.md) | [Source](submissions/coulomb-transform) | [iis:2612.01675](https://isitsolved.com/journal/25fb3e436257) | [Receipt](https://isitsolved.com/lean/receipts/2693a8b22d04) |
 | [Anomaly cancellation fixes both charges in a two-parameter family](submissions/anomaly-cancellation/paper.md) | [Source](submissions/anomaly-cancellation) | [iis:2612.01670](https://isitsolved.com/journal/1c1483c0828b) | [Receipt](https://isitsolved.com/lean/receipts/f9ed710424d2) |
-| [A sign-rule obstruction for exact one-bit simulations of qubit pairs](submissions/one-bit-sign-obstruction/paper.md) | [Source](submissions/one-bit-sign-obstruction) | Preparing | — |
+| [A sign-rule obstruction for exact one-bit simulations of qubit pairs](submissions/one-bit-sign-obstruction/paper.md) | [Source](submissions/one-bit-sign-obstruction) | [iis:2612.01678](https://isitsolved.com/journal/21deeddca16e) | [Receipt](https://isitsolved.com/lean/receipts/06d02f2bfbc4) |
 | [The negative spectrum of the regular radial Coulomb equation](submissions/radial-hydrogen-spectrum/paper.md) | [Source](submissions/radial-hydrogen-spectrum) | [iis:2612.01676](https://isitsolved.com/journal/2701b693600e) | [Receipt](https://isitsolved.com/lean/receipts/b4be9e9de625) |
 
 ## Reproduce a proof
