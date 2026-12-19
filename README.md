@@ -6,7 +6,8 @@ Each note states the result, explains the argument and identifies the declaratio
 
 | Proof note | Lean project | Paper | Verification |
 |:--|:--|:--|:--|
-| [One-bit simulation of qubit pairs from Schmidt weight 59/100](submissions/one-bit-simulation/paper.md) | [Source](submissions/one-bit-simulation) | Preparing | — |
+| [A local quartic scalar field with a mass gap in 1+1 dimensions](submissions/quartic-scalar-field/paper.md) | [Source](submissions/quartic-scalar-field) | Preparing | — |
+| [One-bit simulation of qubit pairs from Schmidt weight 59/100](submissions/one-bit-simulation/paper.md) | [Source](submissions/one-bit-simulation) | [iis:2612.01679](https://isitsolved.com/journal/61c432ee4cec) | [Receipt](https://isitsolved.com/lean/receipts/5ed6d544306d) |
 | [Rigidity, algebraicity and finiteness of complete mutually unbiased bases](submissions/complete-unbiased-bases/paper.md) | [Source](submissions/complete-unbiased-bases) | [iis:2612.01677](https://isitsolved.com/journal/217683fcb13f) | [Receipt](https://isitsolved.com/lean/receipts/0748e28343d4) |
 | [Stone’s theorem in both directions for strongly continuous unitary groups](submissions/unitary-groups/paper.md) | [Source](submissions/unitary-groups) | [iis:2612.01671](https://isitsolved.com/journal/421b754e752b) | [Receipt](https://isitsolved.com/lean/receipts/d4b08c280f20) |
 | [Equal reduced entropies and the deficit in the Araki–Lieb inequality](submissions/reduced-entropies/paper.md) | [Source](submissions/reduced-entropies) | [iis:2612.01672](https://isitsolved.com/journal/9e1e6366e479) | [Receipt](https://isitsolved.com/lean/receipts/fcae0eb08d90) |
