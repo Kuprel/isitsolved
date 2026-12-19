@@ -24,9 +24,11 @@ Each note states the result, explains the argument and identifies the declaratio
 | [The Coulomb potential as the Fourier transform of static exchange](submissions/coulomb-transform/paper.md) | [Source](submissions/coulomb-transform) | [iis:2612.01675](https://isitsolved.com/journal/25fb3e436257) | [Receipt](https://isitsolved.com/lean/receipts/2693a8b22d04) |
 | [Anomaly cancellation fixes both charges in a two-parameter family](submissions/anomaly-cancellation/paper.md) | [Source](submissions/anomaly-cancellation) | [iis:2612.01670](https://isitsolved.com/journal/1c1483c0828b) | [Receipt](https://isitsolved.com/lean/receipts/f9ed710424d2) |
 | [A sign-rule obstruction for exact one-bit simulations of qubit pairs](submissions/one-bit-sign-obstruction/paper.md) | [Source](submissions/one-bit-sign-obstruction) | [iis:2612.01678](https://isitsolved.com/journal/21deeddca16e) | [Receipt](https://isitsolved.com/lean/receipts/06d02f2bfbc4) |
-| [Support and marginal constraints on a putative seven-qubit code of dimension 25](submissions/quantum-code-support/paper.md) | [Source](submissions/quantum-code-support) | Preparing | — |
-| [An integer test for magic-state gain and exclusions for candidate code spectra](submissions/magic-state-integer-test/paper.md) | [Source](submissions/magic-state-integer-test) | Preparing | — |
+| [Support and marginal constraints on a putative seven-qubit code of dimension 25](submissions/quantum-code-support/paper.md) | [Source](submissions/quantum-code-support) | [iis:2612.01689](https://isitsolved.com/journal/68c998886cac) | [Receipt](https://isitsolved.com/lean/receipts/045de3dafcdc) |
+| [An integer test for magic-state gain and exclusions for candidate code spectra](submissions/magic-state-integer-test/paper.md) | [Source](submissions/magic-state-integer-test) | [iis:2612.01690](https://isitsolved.com/journal/79650b9a3fbd) | [Receipt](https://isitsolved.com/lean/receipts/e1e2a45fe600) |
 | [The negative spectrum of the regular radial Coulomb equation](submissions/radial-hydrogen-spectrum/paper.md) | [Source](submissions/radial-hydrogen-spectrum) | [iis:2612.01676](https://isitsolved.com/journal/2701b693600e) | [Receipt](https://isitsolved.com/lean/receipts/b4be9e9de625) |
+| [Submodularity and weak monotonicity do not imply the Zhang–Yeung inequality](submissions/entropy-profile-obstruction/paper.md) | [Source](submissions/entropy-profile-obstruction) | Preparing | — |
+| [Finite quantum reconstruction from normalized experiments and control assumptions](submissions/finite-quantum-reconstruction/paper.md) | [Source](submissions/finite-quantum-reconstruction) | Preparing | — |
 
 ## Reproduce a proof
 
