@@ -8,7 +8,7 @@ Which part of a charge assignment is determined by cancellation, and which part 
 
 Write $q$ for the charge of the up quark and $e$ for that of the charged lepton. Measure charge in units of the partner difference. The down quark has charge $q-1$ and the neutrino has charge $e+1$. Assign to a doublet the average of its two charges and to a singlet its own charge.
 
-**Theorem 1 (`Theory.AnomalyTraces.family_cancel`).** For all real $q,e$, the diagonal trace polynomial of the following family vanishes identically if and only if $q=2/3$ and $e=-1$.
+**Theorem 1 (the five multiplets, `ChargeCancellation.family_cancel`).** For all real $q,e$, the diagonal trace polynomial of the following family vanishes identically if and only if $q=2/3$ and $e=-1$.
 
 | Multiplet | Colours | Partners | Sign | Hypercharge $Y$ |
 |---|---:|---:|---:|---:|
@@ -59,13 +59,15 @@ The linear trace forces $e=-1$, and the weak coefficient then forces $3q=2$. At 
 
 ## Changing a single row
 
-A useful check on the scope of the theorem is to append a right-handed neutrino, a colour and weak singlet of sign $-1$ and hypercharge $e+1$. Its contribution subtracts $e+1$ from $G$ and $(e+1)^3$ from $C$. It leaves $S$ and $W$ unchanged. The remaining condition is the line $3q+e=1$. Thus the specified list of multiplets does real work in the uniqueness statement.
+**Theorem 2 (extra singlet, `ChargeCancellation.extra_singlet`).** The four coefficients vanish precisely on the line $3q+e=1$ when we append a right-handed neutrino, a colour and weak singlet of sign $-1$ and hypercharge $e+1$. Its contribution subtracts $e+1$ from $G$ and $(e+1)^3$ from $C$. It leaves $S$ and $W$ unchanged. The cubic coefficient is now a multiple of the weak coefficient. Thus the specified list of multiplets does real work in the uniqueness statement.
 
 The physical motivation for this type of calculation is discussed in [Electric Charge Quantization](https://arxiv.org/abs/hep-ph/9209259). The formal result is an algebraic equivalence for the displayed family. The physical demand that a given theory pass the trace tests, the choice of representations and the charge normalization are outside this equivalence.
 
 ## Reading the formal proof
 
-The attached project starts with the finite list and its signed sums in `math/Charges.lean`. The second file expands one row for the four possible combinations of multiplicities, sums the expansions by induction, and evaluates the polynomial at the four points above. Running `lake build` checks the imported proofs and prints the logical dependencies of Theorem 1.
+The attached project starts with the finite list and its signed sums in `math/Charges.lean`. The second file expands one row for the four possible combinations of multiplicities, sums the expansions by induction, and evaluates the polynomial at the four points above. Running `lake build` checks the imported proofs and prints the logical dependencies of both theorems.
+
+The Lean 4.33.0 entry module restates the two results with the same hypotheses and conclusions. Version 2 gives the singlet comparison its own numbered result and supplies explicit theorem declarations at the project root for the verifier. The underlying proofs are unchanged.
 
 ## Source material
 
