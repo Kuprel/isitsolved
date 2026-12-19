@@ -1,0 +1,9 @@
+.DS_Store
+.lake/
+records/
+*.zip
+*.olean
+*.ilean
+*.c
+*.trace
+__pycache__/
