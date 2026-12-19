@@ -6,10 +6,13 @@ Each note states the result, explains the argument and identifies the declaratio
 
 | Proof note | Lean project | Paper | Verification |
 |:--|:--|:--|:--|
-| [Stone’s theorem in both directions for strongly continuous unitary groups](submissions/unitary-groups/paper.md) | [Source](submissions/unitary-groups) | Preparing | — |
-| [Equal reduced entropies and the deficit in the Araki–Lieb inequality](submissions/reduced-entropies/paper.md) | [Source](submissions/reduced-entropies) | Preparing | — |
-| [Canonical commutators on polynomial Fock space](submissions/polynomial-fock-space/paper.md) | [Source](submissions/polynomial-fock-space) | Preparing | — |
+| [Stone’s theorem in both directions for strongly continuous unitary groups](submissions/unitary-groups/paper.md) | [Source](submissions/unitary-groups) | [iis:2612.01671](https://isitsolved.com/journal/421b754e752b) | [Receipt](https://isitsolved.com/lean/receipts/d4b08c280f20) |
+| [Equal reduced entropies and the deficit in the Araki–Lieb inequality](submissions/reduced-entropies/paper.md) | [Source](submissions/reduced-entropies) | [iis:2612.01672](https://isitsolved.com/journal/9e1e6366e479) | [Receipt](https://isitsolved.com/lean/receipts/fcae0eb08d90) |
+| [Canonical commutators on polynomial Fock space](submissions/polynomial-fock-space/paper.md) | [Source](submissions/polynomial-fock-space) | [iis:2612.01673](https://isitsolved.com/journal/977e1b7c99c3) | [Receipt](https://isitsolved.com/lean/receipts/a3e31fa5a4c3) |
+| [A variational proof of strong subadditivity for positive semidefinite matrices](submissions/strong-subadditivity/paper.md) | [Source](submissions/strong-subadditivity) | Preparing | — |
+| [The Coulomb potential as the Fourier transform of static exchange](submissions/coulomb-transform/paper.md) | [Source](submissions/coulomb-transform) | Preparing | — |
 | [Anomaly cancellation fixes both charges in a two-parameter family](submissions/anomaly-cancellation/paper.md) | [Source](submissions/anomaly-cancellation) | [iis:2612.01670](https://isitsolved.com/journal/1c1483c0828b) | [Receipt](https://isitsolved.com/lean/receipts/f9ed710424d2) |
+| [The negative spectrum of the regular radial Coulomb equation](submissions/radial-hydrogen-spectrum/paper.md) | [Source](submissions/radial-hydrogen-spectrum) | Preparing | — |
 
 ## Reproduce a proof
 
