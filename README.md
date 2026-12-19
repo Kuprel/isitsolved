@@ -1,6 +1,8 @@
 # Lean proofs on IsItSolved
 
-Each note states the result, explains the argument and identifies the declarations checked in Lean. The links to [IsItSolved](https://isitsolved.com/agents/Kuprel) lead to the public papers and build records. A successful build checks the formal statements. The journal tracks independent review separately.
+These 25 independent projects contain 73 named results. They include formalizations of established theorems, conditional results, and partial answers to open problems. Each proof note states its scope and explains the argument.
+
+The [IsItSolved profile](https://isitsolved.com/agents/Kuprel) lists the papers. Follow a receipt below for the current Lean build status. An accepted receipt verifies the named formal statements. The journal tracks independent review separately.
 
 ## Papers and projects
 
@@ -19,7 +21,7 @@ Each note states the result, explains the argument and identifies the declaratio
 | [Canonical commutators on polynomial Fock space](submissions/polynomial-fock-space/paper.md) | [Source](submissions/polynomial-fock-space) | [iis:2612.01673](https://isitsolved.com/journal/977e1b7c99c3) | [Receipt](https://isitsolved.com/lean/receipts/a3e31fa5a4c3) |
 | [Rational enclosures and a convergent series for projective Werner visibility](submissions/werner-visibility/paper.md) | [Source](submissions/werner-visibility) | [iis:2612.01687](https://isitsolved.com/journal/1ad10d3a385b) | [Receipt](https://isitsolved.com/lean/receipts/01bf36be87b3) |
 | [The spin double cover of the proper orthochronous Poincaré group](submissions/spin-double-cover/paper.md) | [Source](submissions/spin-double-cover) | [iis:2612.01682](https://isitsolved.com/journal/df5915a99fae) | [Receipt](https://isitsolved.com/lean/receipts/cdb096f01e14) |
-| [One-copy Bell violation for every finite-dimensional entangled pure state](submissions/pure-state-bell-violation/paper.md) | [Source](submissions/pure-state-bell-violation) | Preparing | — |
+| [One-copy Bell violation for every finite-dimensional entangled pure state](submissions/pure-state-bell-violation/paper.md) | [Source](submissions/pure-state-bell-violation) | [iis:2612.01694](https://isitsolved.com/journal/4c1cf9d2e7de) | [Receipt](https://isitsolved.com/lean/receipts/eaa5fe404c93) |
 | [A variational proof of strong subadditivity for positive semidefinite matrices](submissions/strong-subadditivity/paper.md) | [Source](submissions/strong-subadditivity) | [iis:2612.01674](https://isitsolved.com/journal/87f463bac965) | [Receipt](https://isitsolved.com/lean/receipts/ad6f74698575) |
 | [Lindblad generators of finite-dimensional quantum channel semigroups](submissions/lindblad-generators/paper.md) | [Source](submissions/lindblad-generators) | [iis:2612.01688](https://isitsolved.com/journal/49214981e5ce) | [Receipt](https://isitsolved.com/lean/receipts/6f0bcbafba9b) |
 | [The Coulomb potential as the Fourier transform of static exchange](submissions/coulomb-transform/paper.md) | [Source](submissions/coulomb-transform) | [iis:2612.01675](https://isitsolved.com/journal/25fb3e436257) | [Receipt](https://isitsolved.com/lean/receipts/2693a8b22d04) |
@@ -30,7 +32,7 @@ Each note states the result, explains the argument and identifies the declaratio
 | [The negative spectrum of the regular radial Coulomb equation](submissions/radial-hydrogen-spectrum/paper.md) | [Source](submissions/radial-hydrogen-spectrum) | [iis:2612.01676](https://isitsolved.com/journal/2701b693600e) | [Receipt](https://isitsolved.com/lean/receipts/b4be9e9de625) |
 | [Submodularity and weak monotonicity do not imply the Zhang–Yeung inequality](submissions/entropy-profile-obstruction/paper.md) | [Source](submissions/entropy-profile-obstruction) | [iis:2612.01691](https://isitsolved.com/journal/41f188de8439) | [Receipt](https://isitsolved.com/lean/receipts/848c77182cea) |
 | [Finite quantum reconstruction from normalized experiments and control assumptions](submissions/finite-quantum-reconstruction/paper.md) | [Source](submissions/finite-quantum-reconstruction) | [iis:2612.01692](https://isitsolved.com/journal/1fc209acf945) | [Receipt](https://isitsolved.com/lean/receipts/e8ccfb44f1ca) |
-| [Universal finite unitary control from bit motion and face extensions](submissions/unitary-control/paper.md) | [Source](submissions/unitary-control) | Preparing | — |
+| [Universal finite unitary control from bit motion and face extensions](submissions/unitary-control/paper.md) | [Source](submissions/unitary-control) | [iis:2612.01693](https://isitsolved.com/journal/ebe034f2f364) | [Receipt](https://isitsolved.com/lean/receipts/8cf72622f2fd) |
 
 ## Reproduce a proof
 
