@@ -8,6 +8,8 @@ Call a positive semidefinite matrix separable if it is a finite sum of positive 
 
 **Theorem 1 (singular input, `AbsoluteSeparability.singular_absolute`).** In any finite bipartite dimension a singular absolutely PPT matrix is absolutely separable.
 
+For states this is Proposition 1 of [Arunachalam, Johnston and Russo](https://arxiv.org/abs/1405.5853).
+
 **Theorem 2 (equal rank-two perturbation, `AbsoluteSeparability.rank_two_endpoint`).** Let $P=P^*=P^2$ have rank two on $\mathbb C^3\otimes\mathbb C^3$ and $t\geq0$. Then $\rho_t=(I+tP)/(9+2t)$ is a density matrix, and the following properties are equivalent,
 $$
 \rho_t\text{ absolutely PPT}

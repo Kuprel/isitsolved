@@ -32,6 +32,8 @@ The ordinary four-party Zhang–Yeung inequality in these labels is $Z\ge0$.
 
 **Theorem 1 (obstruction, `EntropyObstruction.obstruction`).** There exists a normalized profile satisfying both requirements for which $Z<0$.
 
+The table in the proof of Theorem 4 of [Zhang and Yeung](https://www.cs.cornell.edu/courses/cs783/2007fa/papers/ZYnonShannon.pdf) already shows this. It is submodular and monotone, and a monotone table is weakly monotone.
+
 **Theorem 2 (values, `EntropyObstruction.sharp`).** The witness below has $S(U)=2$ and $J=Z=-2$. In particular it attains the lower bound $J\ge-S(U)$ available from the requirements.
 
 ## The witness and all of its tests

@@ -85,6 +85,8 @@ By Theorem 1 the limiting motion is common conjugation. Normalization fixes ever
 
 The Lean project checks these assertions in `N3/Gauge.lean`, `N3/Algebraic.lean` and `N3/Finite.lean`. The result concerns deformations, in distinction to arranging prescribed rays into bases. It gives no bound on the size of the finite set and leaves the [existence question](https://openquantumproblems.com/p/N3) open. In particular it does not exclude a nonempty finite set in dimension six.
 
+Bruzda, Goyeneche and Życzkowski found that the known complete families in dimensions 4, 8, 9 and 16 are isolated, and asked whether this holds in every prime-power dimension. Theorem 3 implies it for every complete family, since normalization is continuous.
+
 ## Source material
 
 - [Open Quantum Problems, complete families outside prime-power dimensions](https://openquantumproblems.com/p/N3)
